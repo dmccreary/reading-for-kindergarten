@@ -1,12 +1,14 @@
 ---
 title: Reading for Kindergarten
 description: An intelligent textbook for teaching reading skills to kindergarten students.
-image: /img/cover.jpg
-og:image: /img/cover.jpg
+image: img/cover.png
+og:image: img/cover.png
+social:
+   cards: false
 ---
 # Welcome to Reading for Kindergarten
 
-![Cover Image](./img/cover.jpg)
+![Cover Image](./img/cover.png)
 
 An intelligent textbook for teaching reading skills to kindergarten students.
 

@@ -1,7 +1,7 @@
 ---
 title: Talking Letters
 description: An interactive alphabet where kindergarten students click on letters to hear them spoken aloud using the Web Speech API.
-image: /sims/talking-letters/talking-letters.png
+image: sims/talking-letters/talking-letters.png
 og:image: /sims/talking-letters/talking-letters.png
 twitter:image: /sims/talking-letters/talking-letters.png
 social:

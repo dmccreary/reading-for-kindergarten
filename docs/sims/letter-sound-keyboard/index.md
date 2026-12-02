@@ -1,7 +1,7 @@
 ---
 title: Letter Sound Keyboard
 description: A virtual keyboard MicroSim that plays letter sounds when keys are pressed, encouraging playful exploration of letter-sound relationships for kindergarten students.
-image: /sims/letter-sound-keyboard/letter-sound-keyboard.png
+image: sims/letter-sound-keyboard/letter-sound-keyboard.png
 og:image: /sims/letter-sound-keyboard/letter-sound-keyboard.png
 twitter:image: /sims/letter-sound-keyboard/letter-sound-keyboard.png
 quality_score: 85

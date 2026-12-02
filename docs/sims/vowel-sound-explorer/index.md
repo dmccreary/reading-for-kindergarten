@@ -1,7 +1,7 @@
 ---
 title: Vowel Sound Explorer
 description: An interactive MicroSim showing short and long vowel sounds with example words and pictures, helping kindergarten students understand that vowels can make different sounds.
-image: /sims/vowel-sound-explorer/vowel-sound-explorer.png
+image: sims/vowel-sound-explorer/vowel-sound-explorer.png
 og:image: /sims/vowel-sound-explorer/vowel-sound-explorer.png
 twitter:image: /sims/vowel-sound-explorer/vowel-sound-explorer.png
 quality_score: 85

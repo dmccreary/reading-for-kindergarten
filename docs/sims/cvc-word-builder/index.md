@@ -1,7 +1,7 @@
 ---
 title: CVC Word Builder
 description: An interactive MicroSim where kindergarten students drag letters to build consonant-vowel-consonant words with audio blending support, developing core decoding skills.
-image: /sims/cvc-word-builder/cvc-word-builder.png
+image: sims/cvc-word-builder/cvc-word-builder.png
 og:image: /sims/cvc-word-builder/cvc-word-builder.png
 twitter:image: /sims/cvc-word-builder/cvc-word-builder.png
 quality_score: 85

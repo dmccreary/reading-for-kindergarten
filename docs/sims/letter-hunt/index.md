@@ -1,7 +1,7 @@
 ---
 title: Letter Hunt
 description: An interactive game where children find and click target letters hidden among other letters to build visual discrimination and letter recognition skills.
-image: /sims/letter-hunt/letter-hunt.png
+image: sims/letter-hunt/letter-hunt.png
 og:image: /sims/letter-hunt/letter-hunt.png
 twitter:image: /sims/letter-hunt/letter-hunt.png
 social:

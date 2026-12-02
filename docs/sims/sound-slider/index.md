@@ -1,7 +1,7 @@
 ---
 title: Sound Slider
 description: Drag a slider to blend sounds into words, giving children kinesthetic control over the blending process and making abstract phonics concepts concrete.
-image: /sims/sound-slider/sound-slider.png
+image: sims/sound-slider/sound-slider.png
 og:image: /sims/sound-slider/sound-slider.png
 twitter:image: /sims/sound-slider/sound-slider.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Animation Library Tester
 description: A testbed demonstrating the shared animation library modules for educational MicroSims.
-image: /sims/animation-lib-tester/animation-lib-tester.png
+image: sims/animation-lib-tester/animation-lib-tester.png
 og:image: /sims/animation-lib-tester/animation-lib-tester.png
 twitter:image: /sims/animation-lib-tester/animation-lib-tester.png
 social:

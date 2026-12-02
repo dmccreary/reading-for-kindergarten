@@ -1,7 +1,7 @@
 ---
 title: Sight Word Flashcards
 description: Interactive flashcards for high-frequency Dolch sight words with audio pronunciation, example sentences, and progress tracking for kindergarten learners.
-image: /sims/sight-word-flashcards/sight-word-flashcards.png
+image: sims/sight-word-flashcards/sight-word-flashcards.png
 og:image: /sims/sight-word-flashcards/sight-word-flashcards.png
 twitter:image: /sims/sight-word-flashcards/sight-word-flashcards.png
 quality_score: 85

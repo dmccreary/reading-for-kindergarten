@@ -1,7 +1,7 @@
 ---
 title: Consonant Sound Match
 description: An interactive MicroSim where kindergarten students click consonant letters to hear their primary sounds with example words and pictures, building systematic letter-sound knowledge.
-image: /sims/consonant-sound-match/consonant-sound-match.png
+image: sims/consonant-sound-match/consonant-sound-match.png
 og:image: /sims/consonant-sound-match/consonant-sound-match.png
 twitter:image: /sims/consonant-sound-match/consonant-sound-match.png
 quality_score: 85

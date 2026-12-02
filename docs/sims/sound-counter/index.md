@@ -1,7 +1,7 @@
 ---
 title: Sound Counter
 description: An interactive MicroSim where kindergarten students count phonemes in spoken words by tapping for each sound heard, developing phoneme segmentation skills essential for reading.
-image: /sims/sound-counter/sound-counter.png
+image: sims/sound-counter/sound-counter.png
 og:image: /sims/sound-counter/sound-counter.png
 twitter:image: /sims/sound-counter/sound-counter.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Word Machine
 description: A fun factory-themed MicroSim where children load sounds into a machine and watch gears spin as the sounds blend into a word, making phonics concrete and engaging.
-image: /sims/word-machine/word-machine.png
+image: sims/word-machine/word-machine.png
 og:image: /sims/word-machine/word-machine.png
 twitter:image: /sims/word-machine/word-machine.png
 quality_score: 85

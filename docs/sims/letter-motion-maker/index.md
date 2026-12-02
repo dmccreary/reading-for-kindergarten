@@ -1,7 +1,7 @@
 ---
 title: Letter Motion Maker
 description: A kinesthetic learning MicroSim where children make body movements that match letter shapes, supporting physical learners and adding movement breaks to literacy instruction.
-image: /sims/letter-motion-maker/letter-motion-maker.png
+image: sims/letter-motion-maker/letter-motion-maker.png
 og:image: /sims/letter-motion-maker/letter-motion-maker.png
 twitter:image: /sims/letter-motion-maker/letter-motion-maker.png
 quality_score: 85

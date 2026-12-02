@@ -1,7 +1,7 @@
 ---
 title: Letter Matching Game
 description: An interactive game where kindergarten students match uppercase letters to their lowercase partners to build letter recognition skills.
-image: /sims/letter-matching-game/letter-matching-game.png
+image: sims/letter-matching-game/letter-matching-game.png
 og:image: /sims/letter-matching-game/letter-matching-game.png
 twitter:image: /sims/letter-matching-game/letter-matching-game.png
 social:

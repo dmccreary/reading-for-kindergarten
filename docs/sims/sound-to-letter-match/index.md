@@ -1,7 +1,7 @@
 ---
 title: Sound-to-Letter Match
 description: An interactive MicroSim where kindergarten students hear a sound and find the letter that makes it, strengthening bidirectional letter-sound connections essential for spelling and reading.
-image: /sims/sound-to-letter-match/sound-to-letter-match.png
+image: sims/sound-to-letter-match/sound-to-letter-match.png
 og:image: /sims/sound-to-letter-match/sound-to-letter-match.png
 twitter:image: /sims/sound-to-letter-match/sound-to-letter-match.png
 quality_score: 85

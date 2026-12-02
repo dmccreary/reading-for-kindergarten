@@ -1,7 +1,7 @@
 ---
 title: Sight Word Bingo
 description: An interactive bingo game where kindergarteners listen to spoken sight words and mark them on their card, combining auditory and visual word recognition practice.
-image: /sims/sight-word-bingo/sight-word-bingo.png
+image: sims/sight-word-bingo/sight-word-bingo.png
 og:image: /sims/sight-word-bingo/sight-word-bingo.png
 twitter:image: /sims/sight-word-bingo/sight-word-bingo.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Celebration Animation Tester
 description: A testbed for various celebration animations that can be reused across educational MicroSims to reward student achievements.
-image: /sims/celebration-animation-tester/celebration-animation-tester.png
+image: sims/celebration-animation-tester/celebration-animation-tester.png
 og:image: /sims/celebration-animation-tester/celebration-animation-tester.png
 twitter:image: /sims/celebration-animation-tester/celebration-animation-tester.png
 social:

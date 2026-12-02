@@ -1,7 +1,7 @@
 ---
 title: Nonsense Word Generator
 description: Generate and decode made-up CVC words to practice pure phonics decoding skills without relying on word memorization or picture clues.
-image: /sims/nonsense-word-generator/nonsense-word-generator.png
+image: sims/nonsense-word-generator/nonsense-word-generator.png
 og:image: /sims/nonsense-word-generator/nonsense-word-generator.png
 twitter:image: /sims/nonsense-word-generator/nonsense-word-generator.png
 quality_score: 85

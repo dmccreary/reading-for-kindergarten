@@ -1,7 +1,7 @@
 ---
 title: First Sound Finder
 description: Listen to a word and identify the first sound from multiple picture choices. Develops phonemic awareness skills critical for early reading success.
-image: /sims/first-sound-finder/first-sound-finder.png
+image: sims/first-sound-finder/first-sound-finder.png
 og:image: /sims/first-sound-finder/first-sound-finder.png
 twitter:image: /sims/first-sound-finder/first-sound-finder.png
 social:

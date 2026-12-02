@@ -1,7 +1,7 @@
 ---
 title: Letter Tracing
 description: An interactive MicroSim where kindergarten students trace letters with finger or mouse to learn proper letter formation and stroke order with visual guides, colorful trails, and celebratory feedback.
-image: /sims/letter-tracing/letter-tracing.png
+image: sims/letter-tracing/letter-tracing.png
 og:image: /sims/letter-tracing/letter-tracing.png
 twitter:image: /sims/letter-tracing/letter-tracing.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Reading Progress Path
 description: A visual journey map showing the path from learning letters to reading, with stations for each skill area that link to related MicroSims and track progress.
-image: /sims/reading-progress-path/reading-progress-path.png
+image: sims/reading-progress-path/reading-progress-path.png
 og:image: /sims/reading-progress-path/reading-progress-path.png
 twitter:image: /sims/reading-progress-path/reading-progress-path.png
 quality_score: 85

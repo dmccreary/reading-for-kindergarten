@@ -1,7 +1,7 @@
 ---
 title: VC Word Blender
 description: Blend vowel-consonant combinations like -at, -in, -op as a stepping stone to full CVC word reading, with animated letter merging and example words.
-image: /sims/vc-word-blender/vc-word-blender.png
+image: sims/vc-word-blender/vc-word-blender.png
 og:image: /sims/vc-word-blender/vc-word-blender.png
 twitter:image: /sims/vc-word-blender/vc-word-blender.png
 quality_score: 85

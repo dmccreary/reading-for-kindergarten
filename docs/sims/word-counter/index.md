@@ -1,7 +1,7 @@
 ---
 title: Word Counter
 description: An interactive MicroSim where kindergarten students count words in sentences by tapping once per word, developing the concept of word and one-to-one correspondence.
-image: /sims/word-counter/word-counter.png
+image: sims/word-counter/word-counter.png
 og:image: /sims/word-counter/word-counter.png
 twitter:image: /sims/word-counter/word-counter.png
 quality_score: 85

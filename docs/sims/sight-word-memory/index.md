@@ -1,7 +1,7 @@
 ---
 title: Sight Word Memory
 description: A classic memory matching game for practicing high-frequency sight words with audio pronunciation and three difficulty levels for kindergarten learners.
-image: /sims/sight-word-memory/sight-word-memory.png
+image: sims/sight-word-memory/sight-word-memory.png
 og:image: /sims/sight-word-memory/sight-word-memory.png
 twitter:image: /sims/sight-word-memory/sight-word-memory.png
 quality_score: 85

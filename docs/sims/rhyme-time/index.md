@@ -1,7 +1,7 @@
 ---
 title: Rhyme Time
 description: An interactive matching game where kindergarten students match rhyming word pairs, developing phonemic awareness and rhyme recognition skills essential for early reading.
-image: /sims/rhyme-time/rhyme-time.png
+image: sims/rhyme-time/rhyme-time.png
 og:image: /sims/rhyme-time/rhyme-time.png
 twitter:image: /sims/rhyme-time/rhyme-time.png
 quality_score: 85
