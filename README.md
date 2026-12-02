@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/reading-for-kindergarten/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Freading--for--kindergarten-blue?logo=github)](https://github.com/dmccreary/reading-for-kindergarten)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -13,7 +14,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/reading-for-kind
 
 ## Overview
 
-Reading for Kindergarten is an interactive, AI-generated intelligent textbook designed to teach foundational reading skills to kindergarten students (ages 5-6). Built using MkDocs with the Material theme, it incorporates learning graphs, concept dependencies, and interactive visualizations to create an engaging learning experience.
+Reading for Kindergarten is an interactive, AI-generated intelligent textbook designed to teach foundational reading skills to kindergarten students (ages 5-6). Built using MkDocs with the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it incorporates learning graphs, concept dependencies, and interactive visualizations to create an engaging learning experience.
 
 The textbook follows Bloom's Taxonomy (2001 revision) for learning outcomes and uses concept dependency graphs to ensure proper prerequisite sequencing. Content progresses from foundational concepts like spoken language and print awareness through letter recognition, phonemic awareness, phonics, and ultimately to independent reading skills.
 
@@ -67,6 +68,7 @@ This project uses MkDocs with the Material theme:
 pip install mkdocs
 pip install mkdocs-material
 pip install pillow cairosvg  # For social media cards
+pip install zensical          # the Rust-based successor to MkDocs
 ```
 
 Or use conda:
@@ -83,23 +85,23 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -174,6 +176,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Network visualization library for learning graphs
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for open source projects
